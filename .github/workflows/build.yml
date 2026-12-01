@@ -23,11 +23,11 @@ jobs:
 
       - name: Build APK
         run: |
-          unzip -o BabrakSTOP018.zip -d project
+          unzip -o BabrakSTOP019.zip -d project
           cd "$(dirname "$(find project -name settings.gradle -o -name settings.gradle.kts | head -n 1)")"
           gradle assembleDebug
 
       - uses: actions/upload-artifact@v4
         with:
-          name: Babrak-STOP-018
+          name: Babrak-STOP-019
           path: '**/build/outputs/apk/debug/*.apk'
