@@ -1,10 +1,6 @@
-
 name: Build Babrak STOP APK
 
-on:
-  push:
-    branches: [main]
-  workflow_dispatch:
+"on": [push, workflow_dispatch]
 
 jobs:
   build:
