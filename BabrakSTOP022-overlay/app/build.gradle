@@ -1,0 +1,2 @@
+plugins { id 'com.android.application' }
+android { namespace 'sk.strankove.hodiny.v12'; compileSdk 34; defaultConfig { applicationId 'sk.strankove.hodiny.v12'; minSdk 29; targetSdk 34; versionCode 22; versionName '0.22' } }
